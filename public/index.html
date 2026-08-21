@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ogilloflex Car Hire — reliable, affordable and professional car hire across Kenya.">
+  <meta name="theme-color" content="#06152d">
+  <title>Ogilloflex Car Hire | Drive With Comfort. Arrive In Style.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Ogilloflex home">
+        <span class="brand-mark"><span></span><i></i></span>
+        <span><b>OGILLO</b><em>FLEX</em><small>CAR HIRE</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#fleet">Our Fleet</a>
+        <a href="#services">Services</a>
+        <a href="#locations">Locations</a>
+        <a href="#about">About Us</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost" data-open-booking>Book a car</button>
+        <a class="btn btn-gold" href="#fleet">Explore fleet</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#fleet">Our Fleet</a>
+      <a href="#services">Services</a>
+      <a href="#locations">Locations</a>
+      <a href="#about">About Us</a>
+      <button class="btn btn-gold" data-open-booking>Book a car</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-media">
+        <div class="hero-image"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-glow"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><span class="dot"></span> Premium mobility across Kenya</span>
+          <h1>Drive with comfort.<br><span>Arrive in style.</span></h1>
+          <p>Reliable, affordable and professional car hire for business, travel, events and every journey in between.</p>
+          <div class="hero-actions">
+            <button class="btn btn-gold btn-large" data-open-booking>Book a car <span class="material-symbols-outlined">arrow_forward</span></button>
+            <a class="text-link" href="#fleet">Explore our fleet <span class="material-symbols-outlined">arrow_downward</span></a>
+          </div>
+        </div>
+
+        <form class="search-card reveal delay-1" id="searchForm">
+          <div class="search-heading">
+            <div>
+              <span class="eyebrow dark">Find your next car</span>
+              <h2>Ready when you are.</h2>
+            </div>
+            <span class="search-status"><span></span> Available today</span>
+          </div>
+          <div class="search-grid">
+            <label class="field">
+              <span>Pick-up location</span>
+              <div><span class="material-symbols-outlined">location_on</span><input id="pickupLocation" required placeholder="Nairobi, Kenya"></div>
+            </label>
+            <label class="field">
+              <span>Pick-up date</span>
+              <div><span class="material-symbols-outlined">calendar_today</span><input id="pickupDate" type="date" required></div>
+            </label>
+            <label class="field">
+              <span>Return date</span>
+              <div><span class="material-symbols-outlined">event</span><input id="returnDate" type="date" required></div>
+            </label>
+            <button class="btn btn-navy search-btn" type="submit">Search cars <span class="material-symbols-outlined">arrow_forward</span></button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div><span class="material-symbols-outlined">verified_user</span><div><b>Well maintained</b><small>Vehicles checked & ready</small></div></div>
+        <div><span class="material-symbols-outlined">badge</span><div><b>Professional service</b><small>Support when you need it</small></div></div>
+        <div><span class="material-symbols-outlined">location_on</span><div><b>Kenya-wide</b><small>Flexible pickup options</small></div></div>
+        <div><span class="material-symbols-outlined">thumb_up</span><div><b>Customer first</b><small>Simple, transparent rentals</small></div></div>
+      </div>
+    </section>
+
+    <section class="section fleet-section" id="fleet">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Our collection</span>
+            <h2>A car for every journey.</h2>
+          </div>
+          <p>From economical city drives to spacious SUVs and family vans, choose a vehicle that fits the trip.</p>
+        </div>
+        <div class="filter-row" id="filters" role="tablist" aria-label="Vehicle categories">
+          <button class="filter active" data-filter="All">All vehicles</button>
+          <button class="filter" data-filter="Economy">Economy</button>
+          <button class="filter" data-filter="Sedans">Sedans</button>
+          <button class="filter" data-filter="SUVs">SUVs</button>
+          <button class="filter" data-filter="Vans & Family">Vans & Family</button>
+        </div>
+        <div class="fleet-grid" id="fleetGrid"></div>
+        <div class="center-action"><button class="btn btn-outline" id="loadMore">View full fleet <span class="material-symbols-outlined">arrow_forward</span></button></div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="services">
+      <div class="container">
+        <div class="section-head light reveal">
+          <div><span class="eyebrow">More than car hire</span><h2>Built around your journey.</h2></div>
+          <p>Flexible mobility solutions designed for the way you travel.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card featured reveal">
+            <div class="service-number">01</div><span class="material-symbols-outlined service-icon">directions_car</span>
+            <h3>Self drive</h3><p>Enjoy the freedom to explore Kenya at your own pace with a dependable, well-prepared vehicle.</p><button data-open-booking class="service-link">Hire a car <span class="material-symbols-outlined">arrow_forward</span></button>
+          </article>
+          <article class="service-card reveal"><div class="service-number">02</div><span class="material-symbols-outlined service-icon">person_pin</span><h3>Chauffeur service</h3><p>Professional drivers for business trips, airport transfers, events and special occasions.</p><button data-open-booking class="service-link">Request a driver <span class="material-symbols-outlined">arrow_forward</span></button></article>
+          <article class="service-card reveal"><div class="service-number">03</div><span class="material-symbols-outlined service-icon">flight</span><h3>Airport transfers</h3><p>Reliable pickup and drop-off arranged around your flight, with clear communication from start to finish.</p><button data-open-booking class="service-link">Arrange transfer <span class="material-symbols-outlined">arrow_forward</span></button></article>
+          <article class="service-card reveal"><div class="service-number">04</div><span class="material-symbols-outlined service-icon">business_center</span><h3>Corporate hire</h3><p>Practical daily and long-term vehicle solutions for companies, teams and executives.</p><button data-open-booking class="service-link">Talk to us <span class="material-symbols-outlined">arrow_forward</span></button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split-section" id="about">
+      <div class="container split-grid">
+        <div class="split-image reveal"><div class="image-caption"><span>OGILLOFLEX</span><b>Drive with confidence.</b></div></div>
+        <div class="split-copy reveal">
+          <span class="eyebrow dark">The Ogilloflex difference</span>
+          <h2>Premium service without the premium hassle.</h2>
+          <p>We believe hiring a car should be straightforward: choose the right vehicle, know what it costs, get clear support, and enjoy the road.</p>
+          <div class="check-list">
+            <div><span class="material-symbols-outlined">check_circle</span><span><b>Transparent rates</b><small>No confusing pricing at the point of booking.</small></span></div>
+            <div><span class="material-symbols-outlined">check_circle</span><span><b>Flexible pickup</b><small>Convenient options across key Kenyan locations.</small></span></div>
+            <div><span class="material-symbols-outlined">check_circle</span><span><b>Human support</b><small>Real assistance before, during and after your rental.</small></span></div>
+          </div>
+          <a class="btn btn-navy" href="#locations">Explore locations <span class="material-symbols-outlined">arrow_forward</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section locations-section" id="locations">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="eyebrow dark">Where we operate</span><h2>Find us across Kenya.</h2></div>
+          <p>Start your journey from a convenient pickup point or ask about delivery.</p>
+        </div>
+        <div class="locations-grid">
+          <button class="location-card active"><span class="location-city">Nairobi</span><small>Capital city & business hub</small><span class="material-symbols-outlined">arrow_outward</span></button>
+          <button class="location-card"><span class="location-city">JKIA</span><small>Airport pickup & drop-off</small><span class="material-symbols-outlined">arrow_outward</span></button>
+          <button class="location-card"><span class="location-city">Mombasa</span><small>Coast & city travel</small><span class="material-symbols-outlined">arrow_outward</span></button>
+          <button class="location-card"><span class="location-city">Kisumu</span><small>Western Kenya</small><span class="material-symbols-outlined">arrow_outward</span></button>
+          <button class="location-card"><span class="location-city">Nakuru</span><small>Rift Valley</small><span class="material-symbols-outlined">arrow_outward</span></button>
+          <button class="location-card"><span class="location-city">Eldoret</span><small>North Rift</small><span class="material-symbols-outlined">arrow_outward</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonial-section">
+      <div class="container">
+        <div class="testimonial-card reveal">
+          <span class="quote-mark">“</span>
+          <div><span class="eyebrow">Customer experience</span><blockquote>Simple booking, a clean vehicle and excellent communication. Exactly what a car-hire experience should feel like.</blockquote><div class="testimonial-person"><span class="avatar">AO</span><span><b>Ogilloflex customer</b><small>Kenya</small></span><span class="stars">★★★★★</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="cta-bg"></div>
+      <div class="container cta-content reveal">
+        <span class="eyebrow">Your next journey starts here</span>
+        <h2>Choose your car.<br><span>Make the road yours.</span></h2>
+        <p>Reserve a vehicle today and experience car hire the Ogilloflex way.</p>
+        <div><button class="btn btn-gold btn-large" data-open-booking>Book your car <span class="material-symbols-outlined">arrow_forward</span></button><a class="btn btn-light-outline btn-large" href="https://wa.me/254700000000?text=Hello%20Ogilloflex%20Car%20Hire%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp us <span class="material-symbols-outlined">chat</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand light-brand" href="#home"><span class="brand-mark"><span></span><i></i></span><span><b>OGILLO</b><em>FLEX</em><small>CAR HIRE</small></span></a>
+        <p>Reliable cars. Affordable rates. Exceptional journeys.</p>
+        <div class="socials"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="TikTok">tk</a></div>
+      </div>
+      <div><h4>Company</h4><a href="#about">About us</a><a href="#services">Services</a><a href="#locations">Locations</a><a href="#fleet">Our fleet</a></div>
+      <div><h4>Help</h4><a href="#">FAQs</a><a href="#">Rental requirements</a><a href="#">Terms & conditions</a><a href="#">Privacy</a></div>
+      <div><h4>Contact</h4><a href="tel:+254700000000">+254 700 000 000</a><a href="mailto:hello@ogilloflex.co.ke">hello@ogilloflex.co.ke</a><span>Nairobi, Kenya</span></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Ogilloflex Car Hire. All rights reserved.</span><span>Made for the road ahead.</span></div>
+  </footer>
+
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+      <button class="modal-close" data-close-modal aria-label="Close"><span class="material-symbols-outlined">close</span></button>
+      <div class="modal-head"><span class="eyebrow dark">Reserve a vehicle</span><h2 id="bookingTitle">Let's get you on the road.</h2><p>Send your request and our team will confirm availability.</p></div>
+      <form id="bookingForm" class="booking-form">
+        <div class="form-grid">
+          <label class="field"><span>Vehicle</span><select name="carId" id="bookingCar" required></select></label>
+          <label class="field"><span>Pick-up location</span><input name="pickupLocation" id="bookingPickup" placeholder="Nairobi / JKIA" required></label>
+          <label class="field"><span>Return location</span><input name="returnLocation" placeholder="Same as pickup"></label>
+          <label class="field"><span>Pick-up date</span><input name="pickupDate" id="bookingPickupDate" type="date" required></label>
+          <label class="field"><span>Return date</span><input name="returnDate" id="bookingReturnDate" type="date" required></label>
+          <label class="field"><span>Your name</span><input name="name" placeholder="Full name" required></label>
+          <label class="field"><span>Phone</span><input name="phone" type="tel" placeholder="+254..." required></label>
+          <label class="field"><span>Email <small>(optional)</small></span><input name="email" type="email" placeholder="you@example.com"></label>
+          <label class="field"><span>Service</span><select name="service" required><option value="self-drive">Self drive</option><option value="chauffeur">Chauffeur service</option><option value="airport-transfer">Airport transfer</option><option value="corporate">Corporate hire</option></select></label>
+        </div>
+        <label class="field"><span>Notes</span><textarea name="notes" rows="3" placeholder="Airport pickup, chauffeur, special request..."></textarea></label>
+        <button class="btn btn-gold btn-large full" type="submit" id="bookingSubmit">Send booking request <span class="material-symbols-outlined">arrow_forward</span></button>
+        <p class="form-message" id="bookingMessage" role="status"></p>
+        <a class="btn btn-outline full hidden" id="whatsappBooking" href="#" target="_blank" rel="noopener">Continue on WhatsApp <span class="material-symbols-outlined">chat</span></a>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
